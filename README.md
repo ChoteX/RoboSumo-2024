@@ -340,23 +340,6 @@ Implementation note:
 
 - the code uses `pulseIn()` without a timeout argument, so if an echo is missed the loop can block longer than the nominal interval
 
-### 5. LED brightness
-
-File value:
-
-```cpp
-int ledBrightness = 2;
-```
-
-This can also be changed live through the Serial Monitor by sending a number from `0` to `255`.
-
-Important detail:
-
-- the comment in the sketch says the default is max brightness
-- the actual value is `2`, which is very dim
-
-This setting does not affect robot movement, only the status LEDs.
-
 ### 6. Start delay
 
 The robot uses a hardcoded `5000 ms` wait after the button press.
